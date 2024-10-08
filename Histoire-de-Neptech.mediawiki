@@ -1,4 +1,4 @@
-= Histoire De NepTech =
+# Histoire De NepTech
 
 Neptech a ete fondé en 2020 par trois entrepreneurs : Tanguy Goetz, Corentin Bigot, et Clément
 Rousset. Cette entreprise a pour objectif de développer des solutions pour la décarbonatation des
@@ -7,6 +7,10 @@ L’idée derrière NepTech était de répondre à la demande croissante de tran
 (3,5% depuis 2010 selon globalsov) tout en respectant le plus possible l’environnement tant pour le
 transport de passagers que pour le transport de fret.
 NepTech est donc co-fondé par 3 entrepreneurs :
+
+
+
+![fondateure](https://github.com/user-attachments/assets/fb712de1-ac67-4a86-acf1-6773a8159a44)
 
   
 
