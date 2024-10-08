@@ -1,3 +1,19 @@
-
-                                                      L'Histoire de la course automobile a été marquer par l'exploit en terme d'innovation automobile et parmis elles nous avons Mr Enzo Ferrari, une icone incontournable de la course automobile. Enzo Ferrari a creer la Ferrari une voiture qui surpassee toute les voitures de son époque. Enzo ferrari un Italien de la ville de Modène, un pilote automobile et industriel a fonder en 1947 sa marque ferrari à Maranello en Italie. Le constructeur avait également fondé l'écurie Ferrari en 1929 qui est indissociable du succès de la marque (source : google). La marque ferrari est notament distinguer par sa vitesse et son disigne qui aujourd'hui est devenue une marque de luxe  
-
+                                                            INTRODUCTION
+La green-tech, qu'on appelle aussi eco-tech ou encore clean-tech, regroupe les startups et PME
+offreuses de toutes solutions innovantes permettant de lutter - directement ou indirectement -
+contre le réchauffement climatique. Définition de Bpifrnace.
+A travers ce rapport, nous allons vous présenter notre projet dans le cadre de la SAE, sur la société
+green-tech NepTech. Siégeant au Domaine du Petit Arbois à Aix-en-Provence cette startup réponds
+à une problématique majeure qui hante nos vies depuis les années 70, le réchauffement climatique
+et la pollution des océans. En effet le transport maritime représente un danger pour l’environnement
+sur ces deux domaines. Pour lutter contre cela, le développement durable est la solution. S’adapter
+aux limites de la terre afin de la respecter et de pouvoir y vivre plus longtemps dans les meilleures
+conditions possibles.
+Des solutions ? NepTech en a plein en stock. Leurs navires innovants ne fonctionnant ni au
+supercarburant ni au fioul, sont de véritables merveilles du monde de demain. Équipés d’un moteur
+hybride ou électrique et d’une architecture novatrice leur permettant de réduire considérablement
+la surface de contact avec l’eau. Leur empreinte carbone est considérablement réduite lors du
+fonctionnement de ceux-ci. Limitant la consommation et surtout le rejet d’hydrocarbures dans
+l’environnement. NepTech est une société par action simplifiée, ce qui veut dire qu’elle ne fait pas
+appel aux aides de l’état et se débrouille donc d’elle-même afin d’innover et de bâtir un monde
+meilleur.
