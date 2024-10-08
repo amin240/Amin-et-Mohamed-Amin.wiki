@@ -1,0 +1,3 @@
+
+                                                      L'Histoire de la course automobile a été marquer par l'exploit en terme d'innovation automobile et parmis elles nous avons Mr Enzo Ferrari, une icone incontournable de la course automobile. Enzo Ferrari a creer la Ferrari une voiture qui surpassee toute les voitures de son époque. Enzo ferrari un Italien de la ville de Modène, un pilote automobile et industriel a fonder en 1947 sa marque ferrari à Maranello en Italie. Le constructeur avait également fondé l'écurie Ferrari en 1929 qui est indissociable du succès de la marque (source : google). La marque ferrari est notament distinguer par sa vitesse et son disigne qui aujourd'hui est devenue une marque de luxe  
+
