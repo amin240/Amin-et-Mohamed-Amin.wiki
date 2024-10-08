@@ -8,7 +8,7 @@ L’idée derrière NepTech était de répondre à la demande croissante de tran
 transport de passagers que pour le transport de fret.
 NepTech est donc co-fondé par 3 entrepreneurs :
 
-
+  
 
 ![fondateure](https://github.com/user-attachments/assets/fb712de1-ac67-4a86-acf1-6773a8159a44)
 
@@ -39,7 +39,7 @@ Puis l’a fini à l’Ecole centrale de Nantes. Il travaille en tant que respon
 - Les fondateurs de NepTech : (de gauche à droite dans l’ordre : Corentin Bigot, Tanguy Goetz, Clément
 Rousset.)
 
-
+  
 
 Les trois fondateurs ont fondé NepTech en 2020 il se sont installés à Aix-en-Provence, il se sont fait
 vite remarqué par les collectivités locales tel que la métropole Aix Marseille Provence, BPI France,
@@ -50,7 +50,7 @@ AWARDS 2022 et France mobilité, GREENTECH INNOVATION, BANQUE populaire Méditer
 Agence de l’innovation pour les Transports, Crédit agricole alpes Provence, Energy smart Mobility,
 Climate Launchpad, Lauréat Réseau Entreprendre, Tech innov.
 
-
+  
 
 Malgré toute ces soutiens et ces reconnaissance l’entreprise a fait un appel de fond en 2024 qui leurs
 aura rapporté plus de 1,2 millions d’euros dont 800 000 venant d’un fond indépendant. Tous ces
@@ -58,6 +58,7 @@ revenus ont permis à NepTech de développer leurs premières et seul maquette u
 propulsion Hydrogène mais cet argent a aussi permis à Neptech de développer et de tester ces
 technologies.
 
+  
 
 Ils ont aussi récemment fait un partenariat pour étendre leur gamme de moteur avec un nouveau
 moteur électro-hydrogène. EODecv, leur partenaire, sont eux spécialisés dans les groupes électro-
@@ -71,7 +72,7 @@ les résultats fut très positif car d’après NepTech ce catamaran gagne 30 à
 ces tests fut des réussites NepTech a déclaré au journal en ligne Made in Marseille qu’il y avait des
 technologies à parfaire.
 
-
+  
 
 En mars de cette année NepTech a livrée sont premier bateau l’Escale Sétoise 1 un bateau 100%
 électrique qui après avoir été fabriquée par l’entreprise d’Efilior alias et au siens du chantier naval
