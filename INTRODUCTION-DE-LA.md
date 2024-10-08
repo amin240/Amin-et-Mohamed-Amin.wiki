@@ -1,4 +1,4 @@
-                                                            INTRODUCTION
+#INTRODUCTION
 La green-tech, qu'on appelle aussi eco-tech ou encore clean-tech, regroupe les startups et PME
 offreuses de toutes solutions innovantes permettant de lutter - directement ou indirectement -
 contre le réchauffement climatique. Définition de Bpifrnace.
@@ -17,3 +17,6 @@ fonctionnement de ceux-ci. Limitant la consommation et surtout le rejet d’hydr
 l’environnement. NepTech est une société par action simplifiée, ce qui veut dire qu’elle ne fait pas
 appel aux aides de l’état et se débrouille donc d’elle-même afin d’innover et de bâtir un monde
 meilleur.
+
+
+
