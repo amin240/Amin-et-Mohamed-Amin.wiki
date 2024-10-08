@@ -1,4 +1,4 @@
-# 2. Machines de Neptech 
+= Machines de Neptech = 
 
 Les navires sont dits zéro émission. En effet ce genre de navire n’utilise aucune forme d'énergie fossile. Les navires sont propulsés par 3 types de moteurs : 
 
