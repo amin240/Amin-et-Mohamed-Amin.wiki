@@ -1,0 +1,59 @@
+Les navires sont dits zéro émission. En effet ce genre de navire n’utilise aucune forme d'énergie fossile. Les navires sont propulsés par 3 types de moteurs : 
+
+ - les moteurs électriques : c’est donc un moteur électrique qui propulse le navire 
+
+ - des moteurs hybrides : le moteur peut fonctionner soit à l’électrique, ou, soit à l’hydrogène, pas les deux) 
+
+ - des moteurs hydro-électrique : le moteur utilise les deux types d’énergie en même temps  
+
+NepTech propose 6 types de bateau : le Nep12, le Nep18, le Nep22, le Nep24, le Nep30., et le NepCargo.  
+
+(Modélisation des navires du type “NepShuttle” dans l’ordre) : 
+
+Les bateaux de type Nep suivie d’un nombre (ou NepShuttle) sont des navires de transport de passagers, tandis que le NepCargo est destinée plutôt à un usage de transport de marchandises. 
+
+Des aménagements peuvent aussi être demandé selon les besoins de l’utilisateur. 
+
+Dans le bateau du type Nep, suivis d’un chiffre (ou NepShuttle), la taille (du bateau) varie selon le nombre de bateau qui succède le terme Nep. Le Nep12 est donc plus petit que le Nep18, le Nep18 est plus petit que le Nep22, ainsi de suite. 
+
+    Concernant les dimensiosn des Navire “NepShuttle” ils varient de 11,9m de longueur pour le Nep12, à 30m pour le Nep24, et de 4,9m de largeur pour le Nep12, et jusqu’à 7,4m pour le Nep30, Le tirant d’eau du Nep12 est de 75 cm pour le Nep12, tandis que le tirant d’eau du Nep30 est de 1.34 cm. 
+
+  
+
+    Concernant la capacité de ces bateaux, le nep12 peut accueillir au maximum 50 personne, tandis que le Nep30 peut accueillir jusqu’à 200 passagers. Ces bateaux peuvent aussi accueillir des vélos (le nombre dépend de la taille des bateau), ils sont accessibles aux personnes à mobilité réduite, 2 Membres d’équipage minimum doivent être à bord du navire.  
+
+(Modélisation du Nep12) : 
+
+ 
+
+    Concernant le NepCargo, qui sert à transporter de marchandise, comprend des dimensions qui peuvent aller jusqu’à 24m de longueur, et jusqu’à 8.50m de largeur. Il peut transporter jusqu’à 20 tonnes de marchandises, et 2 membres d’équipage doivent être à bord de ce bateau.  
+
+(Modélisaton du “NepCargo”) : 
+
+ 
+
+Les aménagements, dépendent de la configuration choisis par le client,  
+
+    Par exemple, pour les bateaux de type NepShuttle, il existe une version sans toit, et avec toit (panneau solaire intégré, ou place assise sur le toit), des version “deluxe” et haut de gamme, et bien d’autre aménagement que le client peut demander selon ses besoins.  
+
+ 
+
+    Concernant le NepCargo, il est possible d’installer des cabines fermées grillagés, et un espace libre pour palettes. Tous les navire NepShuttle peuvent être convertible en NepCargo.  
+
+L’entreprise NepTech peut aussi fournir des bateau 100% sur mesure, en dehors des modèles déjà proposés par NepTech.  
+
+C’est le cas du seule navire mise à l’eau par la compagnie, une navette touristique. 100% électrique, mise à l’eau en mars 2024 et commandé par l’Escale Sétoise (entreprise privé).   
+
+    Ses dimensions sont 11,9m de longueur et 4,80 cm de largeur. Il a été construit en aluminium et peut accueillir 70 passagers. Il a une journée complète d’autonomie, ce qui est idéal pour l’utilisateur. 
+
+(Modélisation de la navette de l’Escale Sétoise) :  
+
+NepTech a conçu un autre navire, une vedette scientifique pour le lac Léman. C’est aussi un navire 100% sur-mesure, commandé par l’INRAe, à Thonon les Bains.  
+
+    C’est en vérité un monocoque de 13,5m, propulsé par un moteur hybride diesel-électrique. Il a une vitesse de croisière de 8 nœuds, avec une vitesse pleine charge de 13,5 nœuds. Il a été conçu pour des sorties de 48 heures, ce qui remplit les besoins des chercheurs de l’INRAe, qui effectueront des recherches dans le lac Léman. Le bateau scientifique devrait être mis à l’eau en automne 2024.  
+
+(Modélisation de la vedette scientifque ) : 
+
+Même si NepTech reçoit des commandes pour des bateau 100% sur-mesure, leur modèles proposées ont aussi du succés, 2 navires du type “NepShuttle” sont en construction. Ils ont été commandés par l’Agglomération des Sables d’Olonne.  
+
+    Ce sont des navettes de transport de passager du type Nep12, qui font 11,9m de longueur pour 4,6m de largeur, pouvant accueillir jusqu’à 50 personne, et 8 vélos. Il est propulsé par un moteur hybride, 100% électriques/ H2 ready (système de propulsion à l’hydrogène). La mise à l’eau devrait se faire en 2024. Ces deux navires serviront au transport public de passager aux Sables d’Olonne.  
