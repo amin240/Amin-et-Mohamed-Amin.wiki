@@ -1,4 +1,4 @@
-#INTRODUCTION
+# INTRODUCTION
 La green-tech, qu'on appelle aussi eco-tech ou encore clean-tech, regroupe les startups et PME
 offreuses de toutes solutions innovantes permettant de lutter - directement ou indirectement -
 contre le réchauffement climatique. Définition de Bpifrnace.
