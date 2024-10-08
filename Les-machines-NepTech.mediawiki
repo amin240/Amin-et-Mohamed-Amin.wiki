@@ -14,7 +14,7 @@ Les bateaux de type Nep suivie d’un nombre (ou NepShuttle) sont des navires de
 
 Des aménagements peuvent aussi être demandé selon les besoins de l’utilisateur. 
 
-
+  
 
 Dans le bateau du type Nep, suivis d’un chiffre (ou NepShuttle), la taille (du bateau) varie selon le nombre de bateau qui succède le terme Nep. Le Nep12 est donc plus petit que le Nep18, le Nep18 est plus petit que le Nep22, ainsi de suite. 
 
@@ -22,11 +22,11 @@ Concernant les dimensiosn des Navire “NepShuttle” ils varient de 11,9m de lo
 
 Concernant la capacité de ces bateaux, le nep12 peut accueillir au maximum 50 personne, tandis que le Nep30 peut accueillir jusqu’à 200 passagers. Ces bateaux peuvent aussi accueillir des vélos (le nombre dépend de la taille des bateau), ils sont accessibles aux personnes à mobilité réduite, 2 Membres d’équipage minimum doivent être à bord du navire.  
 
-
+  
 
 Concernant le NepCargo, qui sert à transporter de marchandise, comprend des dimensions qui peuvent aller jusqu’à 24m de longueur, et jusqu’à 8.50m de largeur. Il peut transporter jusqu’à 20 tonnes de marchandises, et 2 membres d’équipage doivent être à bord de ce bateau.  
 
-
+  
  
 Les aménagements, dépendent de la configuration choisis par le client,  
 
@@ -34,7 +34,7 @@ Par exemple, pour les bateaux de type NepShuttle, il existe une version sans toi
 
 Concernant le NepCargo, il est possible d’installer des cabines fermées grillagés, et un espace libre pour palettes. Tous les navire NepShuttle peuvent être convertible en NepCargo.  
 
-
+  
 
 L’entreprise NepTech peut aussi fournir des bateau 100% sur mesure, en dehors des modèles déjà proposés par NepTech.  
 
@@ -46,7 +46,7 @@ NepTech a conçu un autre navire, une vedette scientifique pour le lac Léman. C
 
 C’est en vérité un monocoque de 13,5m, propulsé par un moteur hybride diesel-électrique. Il a une vitesse de croisière de 8 nœuds, avec une vitesse pleine charge de 13,5 nœuds. Il a été conçu pour des sorties de 48 heures, ce qui remplit les besoins des chercheurs de l’INRAe, qui effectueront des recherches dans le lac Léman. Le bateau scientifique devrait être mis à l’eau en automne 2024.  
 
-
+  
 
 Même si NepTech reçoit des commandes pour des bateau 100% sur-mesure, leur modèles proposées ont aussi du succés, 2 navires du type “NepShuttle” sont en construction. Ils ont été commandés par l’Agglomération des Sables d’Olonne.  
 
