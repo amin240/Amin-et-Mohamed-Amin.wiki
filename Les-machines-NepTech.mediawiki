@@ -6,7 +6,7 @@ les moteurs électriques : c’est donc un moteur électrique qui propulse le na
 des moteurs hybrides : le moteur peut fonctionner soit à l’électrique, ou, soit à l’hydrogène, pas les deux) 
 des moteurs hydro-électrique : le moteur utilise les deux types d’énergie en même temps  
 
-
+ 
 
 NepTech propose 6 types de bateau : le Nep12, le Nep18, le Nep22, le Nep24, le Nep30., et le NepCargo.  
 
