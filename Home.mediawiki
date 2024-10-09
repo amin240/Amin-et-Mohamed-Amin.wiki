@@ -4,7 +4,7 @@
   
 
   
-== [[https://github.com/amin240/Amin-et-Mohamed-Amin/wiki/Histoire-de-Neptech|Histoire]] ==
+== [https://github.com/amin240/Amin-et-Mohamed-Amin/wiki/Histoire-de-Neptech Histoire] ==
 
 == [[https://github.com/amin240/Amin-et-Mohamed-Amin/wiki/INTRODUCTION-DE-LA-GRENNTECH|Introduction]] == 
 
