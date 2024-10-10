@@ -6,14 +6,14 @@ va principalement parler des eaux métropolitaines. À travers cette partie. Nou
 eaux actuellement et comment, grâce au projet NepTech on va pouvoir améliorer l’environnement
 marin Français.
 
-  
+
 
 Les eaux maritimes Française subissent de plus en plus la pollution. En 2022, il a été constaté
 que 47 % des eaux maritimes étaient dans un bon ou très bon état écologique. Mais, Une grande
 partie reste dans un état préoccupant, avec 32,5 % des eaux dans un état moyen, et près de 5,8 %
 dans un état qualifié de mauvais. (Sources : En fin de partie.)
 
-  
+
 
 En parallèle, la biodiversité marine française connaît un déclin significatif. Seulement 5% des
 espèces maritimes sont en état de conservation jugée favorable. Le réchauffement climatique, qui
@@ -21,7 +21,7 @@ entraîne une hausse des températures et une acidification des océans, accentu
 vie marine. Entre 1993 et 2020, le niveau des mers s’est élevé de 10 cm sur les côtes françaises,
 aggravant l'érosion et modifiant les écosystèmes côtiers.
 
-  
+
 
 Le transport maritime est une source importante d’émissions de gaz à effet de serre (GES).
 Au total, il représente environ 3 % des GES et, en Europe, 13,5 % des émissions des transports. Les
@@ -33,7 +33,7 @@ polluantes, les moteurs thermiques des navires sont également responsables de l
 nuisances sonores. Ce phénomène entraîne des perturbations importantes pour certaines espèces
 marines, en particulier les cétacés, en gênant leur communication et leur navigation.
 
-  
+
 
 Pour faire face à ces défis, NepTech, développe des navires zéro émission. Spécialisée dans les
 navires électro-hydrogènes et électriques, NepTech propose des solutions permettant de transporter
@@ -51,7 +51,7 @@ permet de diminuer la consommation énergétique de 35 %. Cette innovation rend 
 autonomes et une efficacité énergétique d’énergie, tout en prenant en compte leur impact
 environnemental.
 
-  
+
 
 NepTech collabore avec des entreprises spécialisées dans l’hydrogène, pour concevoir des bateaux
 alimentés par cette même énergie. Car, l’hydrogène est l’une des solutions qui va permettre de faire
@@ -59,7 +59,7 @@ cette transition énergétique vers une consommation plus verte car elle ne prod
 de CO₂. En utilisant cette technologie et cette énergie cela permettra de ne pas émettre de gaz à
 effet de serre et de ne pas émettre de la pollution sonore.
 
-  
+
 
 NepTech, grâce à ces solutions innovantes pourraient devenir l’une des entreprise GreenTech clés
 dans l’amélioration de l’environnement marin français. La réduction des émissions de CO₂ et de SO₂
@@ -69,7 +69,7 @@ pour le transport maritime pourrais donner l’exemple a d’autres pays et NepT
 pionner de cette technologique ce qui accélèrera la transition vers une consommation énergétique
 plus verte.
 
-  
+
 
 Pour conclure, les eaux maritimes française sont fortement affectées par les activités humaines,
 principalement par le transport maritime qui fais principalement usage d'énergie fossiles. C’est
