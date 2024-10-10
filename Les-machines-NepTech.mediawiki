@@ -16,7 +16,7 @@ Des aménagements peuvent aussi être demandé selon les besoins de l’utilisat
 
   
 
-[[https://github.com/amin240/Amin-et-Mohamed-Amin/blob/main/NepTech-Bateau|frame|NepTech-Bateau]
+[[https://github.com/amin240/Amin-et-Mohamed-Amin/blob/main/NepTech-Bateau.png|frame|NepTech-Bateau.png]
 
 (modélisation des machines de NepTech : Nep12, Nep18, Nep22, Nep 24, Nep 30)
 
