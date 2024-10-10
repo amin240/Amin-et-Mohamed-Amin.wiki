@@ -42,7 +42,7 @@ navires conçus par NepTech, mesurant entre 10 et 30 mètres, peuvent accueillir
 passagers ou transporter 20 tonnes de fret, cela change des transports habituels qui consomme
 beaucoup d'énergie et de ressources fossile.
 
-  
+
 
 Les navires de NepTech on était conçu en prenant en compte la consommation d’énergie. Pour
 minimiser cette consommation ils ont eu l’idée de concevoir une innovation technologique intégrant
