@@ -1,5 +1,5 @@
 = [https://github.com/amin240/Amin-et-Mohamed-Amin/wiki Sommaire] =
-[[Sommaire|Sommaire]]
+
   
   
 == [https://github.com/amin240/Amin-et-Mohamed-Amin/wiki/Introduction Introduction] ==
