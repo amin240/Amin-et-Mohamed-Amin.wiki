@@ -25,7 +25,6 @@ Des '''aménagements''' peuvent aussi être demandé selon les besoins de l’ut
 Dans les bateau du type Nep, suivis d’un chiffre (ou NepShuttle), la taille (du bateau) varie selon le nombre de bateau qui succède le terme Nep. Le Nep12 est donc plus petit que le Nep18, le Nep18 est plus petit que le Nep22, ainsi de suite. 
 
 * Concernant les dimensiosn des Navire “NepShuttle” ils varient de '''11,9m''' de longueur pour le '''Nep12''', à '''30m''' pour le '''Nep24''', et de '''4,9m''' de largeur pour le '''Nep12''', et jusqu’à '''7,4m''' pour le '''Nep30''', Le tirant d’eau du '''Nep12''' est de '''75 cm''' pour le '''Nep12''', tandis que le tirant d’eau du '''Nep30''' est de '''1.34 cm'''. 
-<br />
 
 * Concernant la capacité de ces bateaux, le nep12 peut accueillir au maximum '''50 personne''', tandis que le Nep30 peut accueillir jusqu’à '''200 passagers'''. Ces bateaux peuvent aussi accueillir des '''vélos''' (le nombre dépend de la taille des bateau), ils sont accessibles aux '''personnes à mobilité réduite''', '''2''' Membres d’équipage minimum doivent être à bord du navire.  
 
