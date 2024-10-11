@@ -30,7 +30,8 @@ Dans les bateau du type Nep, suivis d’un chiffre (ou NepShuttle), la taille (d
 
 
 
-Concernant le '''NepCargo''', qui sert à transporter de marchandise, comprend des dimensions qui peuvent aller jusqu’à '''24m de longueur, et jusqu’à 8.50m''' de largeur. Il peut transporter jusqu’à '''20 tonnes''' de marchandises, et '''2''' membres d’équipage doivent être à bord de ce bateau.  
+* Concernant le '''NepCargo''', qui sert à transporter de marchandise, comprend des dimensions qui peuvent aller jusqu’à '''24m de longueur, et jusqu’à 8.50m''' de largeur. <br /> 
+* Il peut transporter jusqu’à '''20 tonnes''' de marchandises, et '''2''' membres d’équipage doivent être à bord de ce bateau.  
 
 
 
