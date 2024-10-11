@@ -15,12 +15,10 @@ NepTech est donc co-fondé par 3 entrepreneurs :
 (Les fondateurs de NepTech)
 
 
-
 '''Tanguy Goetz''' est marketing manager il a travaillé pour '''Eurocopter''', '''Safran''',''' SeaBubbles''' ou il a
 rencontré Corentin Bigot et Clément Rousset. Il a fait '''EDCHEC''' ou il y fait un master en Management.
 Il a également fait la Indian Institute of Management Ahmeldabad pour 1 an dans ces études et il est
 maintenant '''CEO chez NepTech'''.
-
 
 
 '''Corentin Bigot''' qui lui est responsable Ingénierie chez NepTech il a travaillé chez Technip en tant que
@@ -28,7 +26,6 @@ Ingénieur Architecture Navale puis en tant que responsable technique à la '''D
 de l'armement puis a '''SeaBubbles''' et il a fini par co-fondé NepTech. Il a fait un Bachelor sur les
 matériaux composites et sur le design à l’université de Brest puis a fait institut des technologies
 navales à Westland aux USA. Il occupe le poste de COT chez NepTech
-
 
 
 '''Clément Rousset''' qui lui était naval architecte chez '''CBYD''' et SeaBubbles, et a co-fondé NepTech. Il a
@@ -40,7 +37,6 @@ Puis l’a fini à l’Ecole centrale de Nantes. Il travaille en tant que respon
 Rousset.)
 
 
-
 Les trois fondateurs ont fondé NepTech en 2020 il se sont installés à Aix-en-Provence, il se sont fait
 vite remarqué par les collectivités locales tel que '''la métropole Aix Marseille Provence,PI France,
 ADEME, VNF, la région SUD, ARBOIS MEDITEANÉE, pole mer méditerranés, Cap énergies, ZEBOX,
@@ -49,17 +45,13 @@ Grâce à tous ces soutiens ils ont pu participer à plusieurs concours dont le 
 '''AWARDS 2020 et France mobilité, GREENTECH INNOVATION, BANQUE populaire Méditerranée,
 Agence de l’innovation pour les Transports, Crédit agricole alpes Provence, Energy smart Mobility,
 Climate Launchpad, Lauréat Réseau Entreprendre, Tech innov.'''
-
 <br \>
-
 Malgré toute ces soutiens et ces reconnaissance l’entreprise a fait un appel de fond en 2024 qui leurs
 aura rapporté plus de 1,2 millions d’euros dont '''800 000''' venant d’un fond indépendant. Tous ces
 revenus ont permis à NepTech de développer leurs premières et seul maquette un '''catamaran à
 propulsion Hydrogène''' mais cet argent a aussi permis à Neptech de développer et de tester ces
 technologies.
-
 <br \>
-
 Ils ont aussi récemment fait un partenariat pour étendre leur gamme de moteur avec un nouveau
 '''moteur électro-hydrogène. EODecv,''' leur partenaire, sont eux spécialisés dans les groupes électro-
 hydrogène et font aussi une solution embarquée pour une navigation zéro émission.
