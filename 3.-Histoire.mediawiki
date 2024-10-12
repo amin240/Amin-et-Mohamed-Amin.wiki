@@ -10,7 +10,7 @@ NepTech est donc co-fondé par 3 entrepreneurs :
 
 
 
-::::[[https://github.com/amin240/Amin-et-Mohamed-Amin/blob/main/fondateure.png|frame|fondateure.png|width=1000px]]
+:::[[https://github.com/amin240/Amin-et-Mohamed-Amin/blob/main/fondateure.png|frame|fondateure.png|width=1000px]]
 
 (Les fondateurs de NepTech)
 
