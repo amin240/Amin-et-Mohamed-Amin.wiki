@@ -59,7 +59,7 @@ Même si NepTech reçoit des commandes pour des bateau '''100% sur-mesure''', le
 
 * Ce sont des navettes de transport de passager du type Nep12, qui font '''11,9m de longueur pour 4,6m de largeur''', pouvant accueillir jusqu’à '''50 personne''', et '''8 vélos'''. Il est propulsé par un '''moteur hybride, 100% électriques/ H2 ready''' (système de propulsion à l’hydrogène). La mise à l’eau devrait se faire en 2024. Ces deux navires serviront au transport public de passager aux Sables d’Olonne.  
 ----
-'''Sources : '''
+'''Source : '''
 
 [https://neptech.co/ Site de NepTech]
 ----
