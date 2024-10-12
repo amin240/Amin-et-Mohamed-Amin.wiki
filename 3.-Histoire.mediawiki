@@ -78,3 +78,7 @@ Source :
 
 [https://neptech.co/ Site de NepTech]
 ----
+
+<blockquote>
+NepTech : Intelligent sea mobility
+</blockquote>
