@@ -1,6 +1,5 @@
-<span style="color: red">
 = Les objectifs environnementaux de NepTech =
-</span>
+
 La '''France''' est l’un des pays qui possède le '''deuxième plus grands territoires maritimes au monde'''.
 Malgré ce '''grand territoire maritime''', certaines zones subissent les conséquences de la '''pollution'''. On
 va principalement parler des '''eaux métropolitaines'''. À travers cette partie. Nous allons voir l’'''état des
