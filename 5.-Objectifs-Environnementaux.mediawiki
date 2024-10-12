@@ -1,4 +1,4 @@
-<span style="color: red;">
+<span style="color: red">
 = Les objectifs environnementaux de NepTech =
 </span>
 La '''France''' est l’un des pays qui possède le '''deuxième plus grands territoires maritimes au monde'''.
